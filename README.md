@@ -18,7 +18,7 @@ OpenSignal stores the text, its publishing address and the order of its addition
 | Token | OpenSignal · OSGN · 18 decimals |
 | Source | [OpenSignal.sol](OpenSignal.sol) · [Sourcify verification](https://repo.sourcify.dev/56/0x7285543835809967332878058960222233333984/) |
 
-This is the production deployment. An earlier mainnet test ending in `1131` had no users. No token migration is required.
+This is the canonical deployment of the OpenSignal protocol on BNB Smart Chain.
 
 ## Read a publication independently
 
